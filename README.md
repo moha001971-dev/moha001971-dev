@@ -14,9 +14,8 @@ An agent that can open files and run tools can be misled by the content it reads
 
 <img src="assets/fire-aegis.svg" alt="FIRE-Aegis in five steps. The model proposes. The governance layer checks, using VeriScope, MCP Firewall, Memory Guard and Delegation. A person approves. The tool runs inside the agreed scope. The run leaves tamper-evident evidence." width="680">
 
-| | |
+| Role | Architect and lead developer |
 |---|---|
-| **Role** | Architect and lead developer |
 | **Built with** | Python, FastAPI, local models through Ollama, SQLite, Arabic and English interface |
 | **Verified** | 111 automated tests, all passing in December 2026 |
 | **Availability** | Proprietary. This is an architecture overview; the source code is private. |
