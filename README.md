@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="FIRE. Bashir Mohamed: software engineering, AI agent security and governance, automation and creative tech." width="100%">
+<img src="assets/github-banner.png" alt="FIRE. Bashir Mohamed: software engineering, AI agent security and governance, automation and creative tech." width="100%">
 
 **Software Engineer | AI Agent Security & Governance | Automation & Creative Tech**
 
